@@ -17,3 +17,5 @@ artifact	0.7859518	0	835	28	892
 artifact	0.6724829	547	345	604	403
 
 artifact	0.66809624	633	403	691	460
+
+[Help for detection file conversion](https://github.com/sharibox/EAD2019/blob/master/fileFormatConverters/any2voc.py)
