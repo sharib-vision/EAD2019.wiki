@@ -9,6 +9,7 @@
 		- generalization_bbox
 		- semantic_masks
 
+*Please note that you should not put any empty folder inside. So, if you are aiming at detection only then please put only "detection_bbox" inside your zipped folder.*
   
 - detection bbox/generalization bbox  - VOC format in  **.txt**
   
