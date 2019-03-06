@@ -51,4 +51,4 @@
 3. **Semantic Segmentation**
 	- Final score: 0.75 * overlap + 0.25 * F2-score (Type-II error)
 
-**Please note that leaderboard shown ranking only on based of your detection method. This is not the final evaluation for generalisation/segmentation or overall**
+**Please note that the leaderboard ranking based on your detection method. This does reflect the final evaluation for generalisation/segmentation/overall. However, you can compare your scores with others by just looking up. Unfortunately we were not able to set-up leaderboard for individual tasks. Also, we think it is interesting to compare different metrics from each other to see how well we perform and where we need improvement**
