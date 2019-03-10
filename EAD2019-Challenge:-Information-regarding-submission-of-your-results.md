@@ -3,11 +3,13 @@
 
 ### Submission Styles
 
-- ead2019_testSubmission.zip
+- ead2019_testSubmission
 
 		- detection_bbox
 		- generalization_bbox
 		- semantic_masks
+
+- Zip the "ead2019_testSubmission" folder and upload
 
 *Please note that you should not put any empty folder inside. So, if you are aiming at detection only then please put only "detection_bbox" inside your zipped folder.*
   
