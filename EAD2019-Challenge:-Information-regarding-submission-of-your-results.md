@@ -9,7 +9,7 @@
 		- generalization_bbox
 		- semantic_masks
 
-- Zip the "ead2019_testSubmission" folder as ead2019_testSubmission.zip and upload to submission page [EAD2019 submission page](https://ead2019.grand-challenge.org/evaluation/submissions/)
+- Zip the "ead2019_testSubmission" folder as ead2019_testSubmission.zip and upload to [EAD2019 submission page](https://ead2019.grand-challenge.org/evaluation/submissions/)
 
 *Please note that you should not put any empty folder inside. So, if you are aiming at detection only then please put only "detection_bbox" inside your zipped folder.*
   
