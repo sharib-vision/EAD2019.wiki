@@ -26,7 +26,7 @@
   		- check our "scripts/run_yolo2voc.py"
   
 - semantic masks
-  	- **_mask.tif** file with 5 channels
+  	- **filename_mask.tif** file with 5 channels
   		
 	``<channel 1: Instrument> <channel 2: Specularity> <channel 3 Artefact> <channel 4: Bubbles> <channel 5: Saturation>``
   		
