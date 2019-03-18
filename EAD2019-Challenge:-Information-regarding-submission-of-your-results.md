@@ -44,7 +44,7 @@
 ### Evaluation Scoring
 
 1. **Endoscopic Artefact Detection**
-	- Final score: 0.6 * mAP + 0.4 * IOU
+	- Final score: 0.6 * mAP + 0.4 * IoU
 
 *Please note that your IoU should be in proportion to mAP if your IoU is too high and mAP low, the panel may decide to pick a different winner who has higher mAP.*
 
