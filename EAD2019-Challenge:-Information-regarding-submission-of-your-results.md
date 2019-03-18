@@ -45,6 +45,9 @@
 
 1. **Endoscopic Artefact Detection**
 	- Final score: 0.6 * mAP + 0.4 * IOU
+
+*Please note that your IoU should be in proportion to mAP if your IoU is too high and mAP low, the panel may decide to pick a different winner who has higher mAP.*
+
 2. **Generalization of Artefact Detection**
 	- Deviation score per class above or below tolerance (+/-5%) will be reported
 
