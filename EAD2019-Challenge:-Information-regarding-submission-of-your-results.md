@@ -44,7 +44,7 @@
 ### Evaluation Scoring
 
 1. **Endoscopic Artefact Detection**
-	- Final score: 0.6 * mAP + 0.4 * IoU
+	- Final score*: 0.6 x mAP + 0.4 x IoU
 
 *Please note that your IoU should be in proportion to mAP, if you **pass** this check criteria, you will see **IoU-mAP ratio check to appear 1** otherwise this will be 0. If your score is 0 then your score will not be considered while picking the winner of detection sub-task.
 
@@ -56,6 +56,6 @@
 	*For example: Lets say tolerance is 10%, then if your algorithm in detection gives an mAP/class of 30% then your generalization should be with in the tolerance range, i.e., 27%<=mAP/class<=33%, in this scenario your deviation will be zero. However, anything below or above will be penalized. Lets say if your algorithm scores 25% on generalization data then your deviation will be 2% which will be reported.*
 	
 3. **Semantic Segmentation**
-	- Final score: 0.75 * overlap + 0.25 * F2-score (Type-II error)
+	- Final score: 0.75 x overlap + 0.25 x F2-score (Type-II error)
 
 **Please note that the leaderboard ranking based on your detection method. This does reflect the final evaluation for generalisation/segmentation/overall. However, you can compare your scores with others by just looking up. Unfortunately we were not able to set-up leaderboard for individual tasks. Also, we think it is interesting to compare different metrics from each other to see how well we perform and where we need improvement**
