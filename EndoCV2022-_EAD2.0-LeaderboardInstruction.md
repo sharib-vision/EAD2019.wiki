@@ -1,68 +1,45 @@
-Welcome to the EndoCV2020 evaluation wiki!
+**Segmentation leaderboard:**
 
-**Features of Evaluation release-I of EAD2020:**
+- Please follow below folder structure:
+*make sure each of the folder contains the exact number of files as in provided for the inference and located in right folder*
 
-[1] Detection - `100` images in `.jpg` format
+> EndoCV2022/segmentation/round1/#yourMasks (all masks should be in .tif format)
 
-[2] Generalization - `50` images in `.jpg` format
+> EndoCV2022/segmentation/round2/#yourMasks (all masks should be in .tif format)
 
-[3] Detection_sequence - `50` images in `.jpg` format ( from a video clip)
+> Put it inside `test_1' folder (or as you like to keep track of your scores)
 
-[4] SemanticSegmentation - `80` images in `.jpg` format
+- Zip your folder `test_1' folder
 
+- [Upload your **segmentation** submission TBD](unknown)
 
-**Rules and information:**
+- Note: all files in segmentation should be ``fileName.tif``
 
-[1] You are not allowed to self-annotate or train your model using these images
+**Detection leaderboard:**
 
-[2] You have to save your results (bounding boxes and masks) and follow the following folder structure to successfully upload on the leaderboard:
+- Folder structure and files that need to be inside your submission:
 
-	- EndoCV2020_testSubmission/detection_bbox
-	- EndoCV2020_testSubmission/generalization_bbox
-	- EndoCV2020_testSubmission/semantic_masks
-	- EndoCV2020_testSubmission/sequence_bbox
+- To convert all your predictions from VOC to json (single file), [please see here](https://github.com/sharibox/EndoCV2021-polyp_det_seg_gen/blob/main/voc2jsonCOCO.py)
 
-`zip` EndoCV2020_testSubmission and submit it to the leaderboard. *Please note that you cannot put any empty folder or folder with less files than provided**. For example, for detection_bbox you need to have all 100 files (in .txt format, see 3) with corresponding filename (EAD2020_testD_0000.txt)... 
-	
+- [Other conversions like yolo2voc can be found here](https://github.com/sharibox/EAD2019)
 
-[3] `EndoCV2020_testSubmission/detection_bbox`: separate `.txt` files for each image and all bounding boxes should be in the VOC format [see here](https://github.com/sharibox/EAD2019/wiki/EAD2019-Challenge:-Information-regarding-submission-of-your-results)
-	
-		<class_name> <confidence> <x1> <y1> <x2> <y2>
-		
-[4] `EndoCV2020_testSubmission/generalization_bbox` and `EndoCV2020_testSubmission/sequence_bbox` follows above [see point 3]
+> EndoCV2022/detection/round1.json
 
-[5] `EndoCV2020_testSubmission/semantic_masks`: please use a `.tif` format for each image with 5 image classes as [5, w, h]. [Related example](https://github.com/sharibox/EAD2019/blob/master/evaluation_semantic/semantic_mask_overlay.py)
-		
-	<channel 1: Instrument> 
-	<channel 2: Specularity>
-	<channel 3: Artefact> 
-	<channel 4: Bubbles> 
-	<channel 5: Saturation>
+> EndoCV2022/detection/round2.json
 
-[6] You are allowed to have only one sub-folder or all sub-folders in [2]. These are options available:
-         
-          * all options (completes all sub-challenge)
-          * detection_bbox, generalization_bbox, sequence_bbox (This completes your detection only sub-challenge)
-          * semantic_masks only (This completes your semantic only sub-challenge)
+> Put it inside `test_1' folder (or as you like to keep track of your scores)
+
+- Zip your folder `test_1' folder
+
+- [Upload your **detection** submission TBD](unknown)
+
+``Wait for the result to appear. Due to large amount of data, this might take a while (approximately 10 mins..., please do not send us any email before this!!!) ``
 
 
-**Features of Evaluation release-I of EDD2020:**
+Please use a `.tif` format for each image with 5 image classes as [5, w, h]. [Related example](https://github.com/sharibox/EAD2019/blob/master/evaluation_semantic/semantic_mask_overlay.py)	
 
-Total of 24 images released. 
-
-[1] You are not allowed to self-annotate or train your model using these images
-
-[2] You have to save your results (bounding boxes and masks) and follow the following folder structure to successfully upload on the leaderboard to EDD challenge website:
-
-- EndoCV2020_testSubmission/detection_bbox
-- EndoCV2020_testSubmission/semantic_masks
-
-[3] You are allowed to have only one sub-folder or all sub-folders in [2]. There is no generalisation data for EDD2020 challenge!!!
-
-[4]`EndoCV2020_testSubmission/semantic_masks`: please use a `.tif` format for each image with 5 image classes as [5, w, h]. [Related example](https://github.com/sharibox/EDD2020/blob/master/semanticSegmentationMetricEvaluation.py)
-
-	<channel 1: BE> 
-	<channel 2: suspicious>
-	<channel 3: HGD> 
-	<channel 4: cancer>
-	<channel 5: polyp>
+	<channel 1: nonmucosa> 
+	<channel 2: artefact>
+	<channel 3: saturation> 
+	<channel 4: specularity> 
+	<channel 5: bubbles>
