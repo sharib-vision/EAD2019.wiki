@@ -13,6 +13,8 @@
 
 - [Upload your **segmentation** submission TBD](unknown)
 
+- [See here how to save images](https://www.scivision.dev/writing-multipage-tiff-with-python/) --> you will get codec error if you so not save in proper format
+
 - Note: all files in segmentation should be ``fileName.tif``
 
 **Detection leaderboard:**
