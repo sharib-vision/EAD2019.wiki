@@ -16,7 +16,9 @@
 - [See here how to save images](https://www.scivision.dev/writing-multipage-tiff-with-python/) --> you will get codec error if you so not save in proper format
 
 ``e.g. code:
+
  from tifffile import imsave
+
  imsave(os.path.join(args.compositeImageDir,fileNameOnly+'.tif'), im_mask) 
 ``
 
